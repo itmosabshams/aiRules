@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Razhman Expert System</title>
+
+  <!-- فونت -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+    <div class="noise"></div>
+  </div>
+
+  <div class="container wide">
+
+    <!-- NAV (Sticky) -->
+    <nav id="topNav" class="nav nav-sticky reveal">
+      <div class="nav-left">
+        <div class="brand">
+          <div class="brand-mark">RZ</div>
+          <div class="brand-text">
+            <div class="brand-name">Razhman</div>
+            <div class="brand-sub">Expert System</div>
+          </div>
+        </div>
+
+        <div class="nav-links">
+          <a class="nav-link" href="#members">اعضا</a>
+          <a class="nav-link" href="#meetings">جلسات</a>
+          <a class="nav-link" href="#laws">نظرات قوانین</a>
+          <a class="nav-link" href="#suggestions">پیشنهادات</a>
+          <a class="nav-link" href="#about">درباره‌ما</a>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <a class="nav-mini" href="/login">ورود</a>
+        <a class="btn btn-outline" href="#chat">مشاهده دمو</a>
+        <a class="btn btn-primary" href="#chat">شروع گفتگو</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-left reveal">
+        <div class="hero-kicker">
+          <span class="spark"></span>
+          سامانه هوشمند قوانین شهرسازی
+        </div>
+
+        <h1 class="hero-title">Razhman Expert System</h1>
+
+        <p class="hero-lead">به راژمان هوشمند قوانین شهرسازی ایران خوش امدید</p>
+
+        <p class="hero-desc">
+          این راژمان بر پایه قوانین شهرسازی ایران و اتاق فکر مجازی با هدف ارتقای کیفیت تصمیم گیری و انطباق با چهار چوب های قانونی طراحی شده است
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#chat">شروع</a>
+          <a class="btn btn-outline" href="#meetings">مشاهده جلسات</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat hover-lift">
+            <div class="stat-num">300+</div>
+            <div class="stat-label">صفحه مستندات</div>
+          </div>
+          <div class="stat hover-lift">
+            <div class="stat-num">RAG</div>
+            <div class="stat-label">پاسخ با منبع</div>
+          </div>
+          <div class="stat hover-lift">
+            <div class="stat-num">API</div>
+            <div class="stat-label">اتصال حرفه‌ای</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="hero-media hover-lift">
+          <div class="media-top">
+            <div class="badge">Demo</div>
+            <div class="media-title">بنر معرفی</div>
+          </div>
+
+          <div class="frame">
+            <div class="frame-inner">
+              <div class="frame-chrome">
+                <span class="dot d1"></span>
+                <span class="dot d2"></span>
+                <span class="dot d3"></span>
+                <span class="chrome-title">Razhman Preview</span>
+              </div>
+
+              <div class="media-video">
+                <!-- ویدیو با صدا: autoplay نداریم چون مرورگر بلاک می‌کند -->
+                <video id="introVideo" playsinline preload="metadata" controls>
+                  <source src="/static/intro.mp4" type="video/mp4">
+                </video>
+
+                <!-- Overlay کنترل حرفه‌ای -->
+                <div id="videoOverlay" class="media-overlay media-overlay-strong">
+                  <button id="playWithSound" class="overlay-cta" type="button">
+                    <span class="play-ico">▶</span>
+                    پخش با صدا
+                  </button>
+                  <div class="overlay-hint">برای پخش با صدا کلیک کنید</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </header>
+
+    <!-- MEMBERS -->
+    <section id="members" class="section">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-title">پروفایل اعضا</div>
+          <div class="section-sub">فعلاً نمایشی — بعداً به دیتابیس وصل می‌کنیم</div>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="person-card reveal hover-lift">
+          <div class="avatar">A</div>
+          <div class="person-meta">
+            <div class="person-name">عضو ۱</div>
+            <div class="person-role">کارشناس شهرسازی</div>
+          </div>
+          <div class="person-tags">
+            <span class="pill">قوانین</span>
+            <span class="pill">تحلیل</span>
+          </div>
+        </article>
+
+        <article class="person-card reveal hover-lift">
+          <div class="avatar">B</div>
+          <div class="person-meta">
+            <div class="person-name">عضو ۲</div>
+            <div class="person-role">پژوهشگر مقررات</div>
+          </div>
+          <div class="person-tags">
+            <span class="pill">مستندات</span>
+            <span class="pill">بازبینی</span>
+          </div>
+        </article>
+
+        <article class="person-card reveal hover-lift">
+          <div class="avatar">C</div>
+          <div class="person-meta">
+            <div class="person-name">عضو ۳</div>
+            <div class="person-role">مدیر جلسه</div>
+          </div>
+          <div class="person-tags">
+            <span class="pill">جلسات</span>
+            <span class="pill">دستورکار</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MEETINGS -->
+    <section id="meetings" class="section">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-title">جلسات، دستور کار و مستندات</div>
+          <div class="section-sub">لیست جلسه‌ها + لینک مستندات (نمایشی)</div>
+        </div>
+      </div>
+
+      <div class="panel pad reveal hover-lift">
+        <div class="table">
+          <div class="trow thead">
+            <div>تاریخ</div>
+            <div>عنوان جلسه</div>
+            <div>دستورکار</div>
+            <div>مستندات</div>
+          </div>
+
+          <div class="trow">
+            <div class="muted">1404/12/10</div>
+            <div>بررسی ضوابط تراکم</div>
+            <div><span class="tag">3 مورد</span></div>
+            <div><a class="link" href="#">مشاهده</a></div>
+          </div>
+
+          <div class="trow">
+            <div class="muted">1404/12/17</div>
+            <div>انطباق کاربری‌ها با طرح</div>
+            <div><span class="tag">5 مورد</span></div>
+            <div><a class="link" href="#">مشاهده</a></div>
+          </div>
+
+          <div class="trow">
+            <div class="muted">1404/12/24</div>
+            <div>جمع‌بندی و تصمیم‌نامه</div>
+            <div><span class="tag">2 مورد</span></div>
+            <div><a class="link" href="#">مشاهده</a></div>
+          </div>
+        </div>
+
+        <div class="hint-line">
+          بعداً این بخش را به آپلود فایل، ذخیره دستورکار و دانلود مستندات وصل می‌کنیم.
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAT -->
+    <main id="chat" class="grid">
+      <section class="panel chat reveal">
+        <div class="panel-head">
+          <div class="panel-title">گفتگو</div>
+          <div class="panel-sub">فعلاً پاسخ‌ها تستی هستند (UI فقط)</div>
+        </div>
+
+        <div id="messages" class="messages">
+          <div class="msg bot">
+            <div class="bubble">
+              سلام 👋 سوالت رو بنویس. من جواب رو از روی مستندات شما پیدا می‌کنم (فعلاً نسخه نمایشی).
+            </div>
+          </div>
+        </div>
+
+        <div class="composer">
+          <textarea id="question" rows="2" placeholder="سوالت را اینجا بنویس… (Enter برای ارسال، Shift+Enter خط جدید)"></textarea>
+          <button id="sendBtn" class="btn btn-primary">ارسال</button>
+        </div>
+
+        <div id="status" class="status" aria-live="polite"></div>
+      </section>
+
+      <aside class="panel side reveal">
+        <div class="panel-head">
+          <div class="panel-title">وضعیت سیستم</div>
+          <div class="panel-sub">بعداً به API واقعی وصل می‌شود</div>
+        </div>
+
+        <div class="card hover-lift">
+          <div class="row">
+            <span>Backend</span>
+            <span class="tag">FastAPI</span>
+          </div>
+          <div class="row">
+            <span>Search</span>
+            <span class="tag warn">Mock</span>
+          </div>
+          <div class="row">
+            <span>Model</span>
+            <span class="tag warn">Not Connected</span>
+          </div>
+        </div>
+
+        <div class="card hover-lift">
+          <div class="card-title">نکته‌ها</div>
+          <ul class="list">
+            <li>ثبت نظر و پیشنهادات فعلاً نمایشی است.</li>
+            <li>بعداً پروفایل اعضا واقعی و قابل ویرایش می‌شود.</li>
+            <li>منابع پاسخ به شکل کارت‌های شیک اضافه می‌شود.</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <!-- LAW COMMENTS -->
+    <section id="laws" class="section">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-title">ثبت نظر بر روی قوانین</div>
+          <div class="section-sub">این فرم فعلاً نمایشی است</div>
+        </div>
+      </div>
+
+      <div class="panel pad reveal hover-lift">
+        <form id="lawCommentForm" class="form-grid">
+          <label class="field">
+            <span>عنوان قانون / ماده</span>
+            <input id="lawTitle" type="text" placeholder="مثلاً: ماده 100، ضوابط تراکم..." />
+          </label>
+
+          <label class="field">
+            <span>نظر شما</span>
+            <textarea id="lawComment" rows="4" placeholder="نظر یا تجربه خود را بنویسید..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">ثبت نظر</button>
+            <div id="lawStatus" class="status"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SUGGESTIONS -->
+    <section id="suggestions" class="section">
+      <div class="section-head reveal">
+        <div>
+          <div class="section-title">پیشنهادات</div>
+          <div class="section-sub">پیشنهاد برای بهبود راژمان (فعلاً نمایشی)</div>
+        </div>
+      </div>
+
+      <div class="panel pad reveal hover-lift">
+        <form id="suggestForm" class="form-grid">
+          <label class="field">
+            <span>موضوع پیشنهاد</span>
+            <input id="sugTitle" type="text" placeholder="مثلاً: اضافه کردن جستجوی دقیق‌تر، دسته‌بندی قوانین..." />
+          </label>
+
+          <label class="field">
+            <span>شرح پیشنهاد</span>
+            <textarea id="sugBody" rows="4" placeholder="پیشنهادتان را کامل توضیح دهید..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">ثبت پیشنهاد</button>
+            <div id="sugStatus" class="status"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <footer id="about" class="about reveal">
+      <div class="about-box hover-lift">
+        <div>
+          <div class="about-title">درباره ما</div>
+          <p class="about-text">
+            راژمان یک سامانه پرسش‌وپاسخ هوشمند روی قوانین و مستندات شهرسازی ایران است که با هدف
+            ارتقای کیفیت تصمیم‌گیری و انطباق با چارچوب‌های قانونی طراحی شده است.
+          </p>
+        </div>
+
+        <div class="about-cols">
+          <div class="mini">
+            <div class="mini-title">محصول</div>
+            <div class="mini-text">Razhman Expert System</div>
+          </div>
+          <div class="mini">
+            <div class="mini-title">دامنه</div>
+            <div class="mini-text">قوانین شهرسازی ایران</div>
+          </div>
+          <div class="mini">
+            <div class="mini-title">نسخه</div>
+            <div class="mini-text">UI v0.6</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 Razhman — سامانه هوشمند قوانین شهرسازی
+      </div>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+
+  <script>
+    // reveal on scroll
+    const els = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      }
+    }, { threshold: 0.12 });
+    els.forEach(el => io.observe(el));
+
+    // sticky nav style on scroll
+    const nav = document.getElementById('topNav');
+    const onScroll = () => {
+      if (window.scrollY > 10) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Play with sound (user gesture)
+    const v = document.getElementById('introVideo');
+    const overlay = document.getElementById('videoOverlay');
+    const btn = document.getElementById('playWithSound');
+
+    if (v && overlay && btn) {
+      btn.addEventListener('click', async () => {
+        try {
+          v.muted = false;
+          v.volume = 1.0;
+          await v.play();
+          overlay.classList.add('hide');
+        } catch (e) {
+          // اگر اجازه نداد، کنترل‌ها هست و کاربر می‌تونه دستی پلی کنه
+          overlay.querySelector('.overlay-hint').textContent = "برای پخش، از کنترل‌های ویدیو استفاده کنید.";
+        }
+      });
+
+      // اگر کاربر با کنترل‌ها پلی کرد، overlay خودکار بره
+      v.addEventListener('play', () => overlay.classList.add('hide'));
+      v.addEventListener('pause', () => overlay.classList.remove('hide'));
+    }
+  </script>
+</body>
+</html>

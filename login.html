@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ورود | Razhman</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+    <div class="noise"></div>
+  </div>
+
+  <div class="container wide">
+    <nav class="nav nav-sticky reveal">
+      <div class="nav-left">
+        <div class="brand">
+          <div class="brand-mark">RZ</div>
+          <div class="brand-text">
+            <div class="brand-name">Razhman</div>
+            <div class="brand-sub">Expert System</div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <a class="btn btn-outline" href="/">بازگشت</a>
+      </div>
+    </nav>
+
+    <main class="auth-wrap">
+      <section class="auth-card reveal">
+        <div class="auth-head">
+          <div class="auth-title">ورود کاربر</div>
+          <div class="auth-sub">فعلاً نمایشی — بعداً تکمیل می‌کنیم</div>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <label class="field">
+            <span>ایمیل</span>
+            <input id="email" type="email" placeholder="example@email.com" autocomplete="username" />
+          </label>
+
+          <label class="field">
+            <span>رمز عبور</span>
+            <input id="password" type="password" placeholder="••••••••" autocomplete="current-password" />
+          </label>
+
+          <button class="btn btn-primary auth-btn" type="submit">ورود</button>
+          <div id="loginStatus" class="status"></div>
+
+          <div class="auth-hint">
+            هنوز حساب کاربری نداری؟ <span class="muted">بعداً ثبت‌نام اضافه می‌کنیم.</span>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/auth.js"></script>
+
+  <script>
+    // reveal on load
+    requestAnimationFrame(() => {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+    });
+  </script>
+</body>
+</html>
